@@ -1,7 +1,7 @@
 # prospeccao-humanizada-br
 
 **Skill de prospecção B2B humanizada no Brasil (v1.1.0).**  
-Repositório **privado** até validação e decisão de licença.
+Repositório público, sem licença por enquanto. Uso e cópia só com autorização do autor.
 
 ## Correções v1.1 (pós-auditoria)
 
@@ -11,14 +11,13 @@ Repositório **privado** até validação e decisão de licença.
 - **Sem modo automático** na v1 (só `aprovacao` | `assistido`)
 - Nome do repo com grafia ASCII correta: **prospeccao** (ç → cç)
 
-## Install (clone privado)
+## Install
 
 ```bash
-git clone git@github.com:vinimrdi/prospeccao-humanizada-br.git ~/.claude/skills/prospeccao-humanizada-br
+git clone https://github.com/vinimrdi/prospeccao-humanizada-br.git ~/.claude/skills/prospeccao-humanizada-br
 ```
 
-## Não usar em cliente até
+## Antes de usar em cliente
 
-1. Auditoria da suíte `tests/aceitacao.md`
-2. Decisão de licença se for abrir
-3. Config de exclusões preenchido no alvo real
+1. Config de exclusões preenchido no alvo real: clientes atuais, já abordados, concorrentes, opt-out.
+2. Fila social e fila de envio aprovadas por humano. Sem modo automático.
